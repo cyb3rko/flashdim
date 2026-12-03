@@ -1987,11 +1987,11 @@ Find the links here or in the section 'Sponsor this project' of this repo:
 
 ## Star History
 
-<a href="https://app.repohistory.com/star-history">
+<a href="https://gitnova.dev/en/r/cyb3rko/flashdim">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://app.repohistory.com/api/svg?repo=cyb3rko/flashdim&type=Date&background=0D1117&color=62C3F8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://app.repohistory.com/api/svg?repo=cyb3rko/flashdim&type=Date&background=FFFFFF&color=6278f8" />
-    <img alt="Star History Chart" src="https://app.repohistory.com/api/svg?repo=cyb3rko/flashdim&type=Date&background=0D1117&color=62C3F8" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitnova.dev/badge/chart/cyb3rko/flashdim.svg?theme=dark&lang=en">
+    <source media="(prefers-color-scheme: light)" srcset="https://gitnova.dev/badge/chart/cyb3rko/flashdim.svg?theme=light&lang=en">
+    <img alt="cyb3rko/flashdim Star History — GitNova" src="https://gitnova.dev/badge/chart/cyb3rko/flashdim.svg?theme=dark&lang=en" width="680">
   </picture>
 </a>
 
