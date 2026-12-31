@@ -63,6 +63,8 @@ class MainActivity : AppCompatActivity() {
     private var currentLevel = -1
     private var maxLevel = -1
     private val camera by lazy { Camera(this) }
+    private val cameraReady: Boolean
+        get() = ::binding.isInitialized && !camera.idEmpty
 
     private var settingsOpened = false
     private var morseActivated = false
@@ -113,7 +115,7 @@ class MainActivity : AppCompatActivity() {
 
     override fun onPostCreate(savedInstanceState: Bundle?) {
         super.onPostCreate(savedInstanceState)
-        if (!Camera.doesDeviceHaveFlash(packageManager)) return
+        if (!cameraReady) return
         initButtonClickListeners()
 
         @Suppress("KotlinConstantConditions")
@@ -139,6 +141,7 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
+        if (!cameraReady) return
         Safe.initialize(applicationContext)
         val restored = restoreLightLevelUi()
         if (!restored) executeAppOpenFlash()
@@ -162,6 +165,7 @@ class MainActivity : AppCompatActivity() {
 
     override fun onPause() {
         super.onPause()
+        if (!cameraReady) return
         if (!settingsOpened && Safe.getBoolean(Safe.PAUSE_FLASH, false)) {
             updateLightLevelView(0)
             binding.seekBar.setProgress(0)
